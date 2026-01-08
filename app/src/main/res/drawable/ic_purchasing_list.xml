@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <path
+        android:fillColor="@color/icon_purchasing"
+        android:pathData="M9,4H15V6H9V4M9,8H15V10H9V8M9,12H13V14H9V12M5,20V2H19V20H5Z" />
+</vector>
